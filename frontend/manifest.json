@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Captura de HTML",
+  "version": "1.0",
+  "permissions": ["tabs", "scripting", "activeTab", "storage"],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "scripts.js"
+  }
+}
